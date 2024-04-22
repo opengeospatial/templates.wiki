@@ -2,9 +2,9 @@ The following SWGs have completed onboarding for Model Driven Standards developm
 
 ## Completed
 
-* MUDDI: The MDS approach was used for developing the MUDDI Conceptual Model candidate Standard. The pipeline was set up on [Gitlab](https://gitlab.ogc.org/ogc/muddi-swg/-/blob/master/.gitlab-ci.yml).
+* MUDDI: The MDS approach was used for developing the MUDDI Conceptual Model candidate Standard. The pipeline was set up on a [Gitlab](https://gitlab.ogc.org/ogc/muddi-swg/-/blob/master/.gitlab-ci.yml) repo.
 
 ## Next on the list
 
-* Topic 21/DGGS - Part 4 - Axis Aligned DGGS: The Gitlab repo is [here](https://gitlab.ogc.org/ogc/dggs-4-axis-aligned-src).
+* Topic 21/DGGS - Part 4 - Axis Aligned DGGS: There is a [Gitlab](https://gitlab.ogc.org/ogc/dggs-4-axis-aligned-src) repo.
 * OMS 3.x

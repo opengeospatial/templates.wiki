@@ -7,4 +7,4 @@ The following SWGs have completed onboarding for Model Driven Standards developm
 ## Next on the list
 
 * Topic 21/DGGS - Part 4 - Axis Aligned DGGS: There is a [Gitlab](https://gitlab.ogc.org/ogc/dggs-4-axis-aligned-src) repo.
-* OMS 3.x
+* OMS 3.x. There is a [GitHub](https://github.com/opengeospatial/om-swg) repo.

@@ -11,3 +11,7 @@ The following SWGs have completed onboarding for Model Driven Standards developm
 ## Next on the list
 
 * SymCore 2.0 from this [GitHub](https://github.com/opengeospatial/styles-and-symbology/tree/main/1-core) repo.
+
+## Deferred to a future major version
+
+* OMS
